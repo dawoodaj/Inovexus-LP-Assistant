@@ -1,0 +1,9 @@
+{
+  "name": "inovexus-lp-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deployable LP Q&A assistant prototype for Inovexus case study",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
